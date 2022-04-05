@@ -26,8 +26,8 @@ incorporate the pyghmi library into a Python application.
 
 Summary: %{common_summary}
 Name: python-%{sname}
-Version: %{?version:%{version}}%{!?version:1.5.29}
-Release: 1%{?dist}
+Version: %{?version:%{version}}%{!?version:1.5.34}
+Release: 2%{?dist}
 Source0: https://tarballs.opendev.org/x/%{sname}/%{sname}-%{version}.tar.gz
 License: ASL 2.0
 Prefix: %{_prefix}
@@ -206,6 +206,9 @@ popd
 %endif # with docs
 
 %changelog
+* Wed Feb 23 2022 Pavel Cahyna <pcahyna@redhat.com> - 1.5.34-2
+- Updated to 1.5.34.
+
 * Fri Aug  6 2021 Pavel Cahyna <pcahyna@redhat.com> - 1.5.29-1
 - Updated to 1.5.29.
 - Avoid dependency on python-pbr, conditionalize docs build, to allow building in RHEL.
